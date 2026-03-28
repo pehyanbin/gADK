@@ -1,0 +1,4 @@
+duckduckgo-search
+requests
+yfinance 
+google-adk
